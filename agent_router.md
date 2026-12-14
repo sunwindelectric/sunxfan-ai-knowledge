@@ -2,7 +2,7 @@
 
 This repository is the structured knowledge base for SUNXFAN (Foshan Sunwind Electric Co., Ltd.), a manufacturer of EC, DC and AC axial and centrifugal fans.
 
-Last updated: 2026-11-13
+Last updated: 2026-12-14
 
 ## Routing rules
 
@@ -42,6 +42,8 @@ Last updated: 2026-11-13
 
 ## Blog
 
+- [How to design EC fan 0-10V / PWM / RS485 circuits](blog/ec-fan-control-circuit-design.html)
+- [Fan Speed Control Interfaces: 0-10V, PWM, Modbus, CAN](blog/dc-fan-speed-control-interface-selection.html)
 - [What Is Fan Noise, Exactly? A Technical Deep Dive](blog/what-is-fan-noise.html)
 - [Navier–Stokes Blow-Up: Does Fan CFD Still Hold Up?](blog/navier-stokes-blowup-cfd-fan-engineering.html)
 - [SUNXFAN to Exhibit at Warsaw HVAC Expo 2027 (Hall F1, Booth 40C)](blog/sunxfan-warsaw-hvac-expo-2027.html)
@@ -58,6 +60,7 @@ Last updated: 2026-11-13
 ## Guides
 
 - [48VDC vs. 800VDC: Telecom Cabinet Fan Selection Guide](guides/48vdc-vs-800vdc-telecom-cabinet-fan-selection-guide.html)
+- [800VDC Brushless Fans: 2026 Technical Requirements](guides/why-800vdc-brushless-fans-are-the-new-standard-for-megawatt-high-voltage-thermal-management.html)
 - [Choosing a Fan System: Commercial vs. Residential](guides/how-to-choose-the-right-fan-system-commercial-vs-residential-ventilation.html)
 - [Data Center Cooling Fans & EC Centrifugal Blowers](guides/data-center-cooling-fans-ec-centrifugal-blowers.html)
 - [EC Fan Products Guide: Centrifugal & Axial Series](guides/sunxfan-fan-product-puzzle-centrifugal-and-axial-series-explained.html)
@@ -65,6 +68,7 @@ Last updated: 2026-11-13
 - [EC vs AC Fans: Which Saves More Energy?](guides/ec-vs-ac-fans-which-saves-more-energy.html)
 - [Fan Manufacturers: Comparison & Selection Guide](guides/fans-manufacturer-technical-comparison-selection-guide.html)
 - [How to Choose a Centrifugal Fan (CFM, Pressure)](guides/how-to-choose-a-centrifugal-fan-cfm-static-pressure-voltage.html)
+- [How to Read a Fan Model Code (BC, EC, DC, AC)](guides/sunxfan-fan-model-code-explained.html)
 - [HRV vs ERV: A Guide to Heat-Recovery Ventilation Fans](guides/hrv-vs-erv-heat-recovery-ventilation-fans-guide.html)
 - [Marine Blower Selection Guide: Why Dual-Inlet Centrifugal Blowers Come First](guides/marine-blower-selection-guide.html)
 - [Mechanical Ventilation Types Explained: MVHR, ERV and PIV](guides/mechanical-ventilation-types-mvhr-erv-piv-explained.html)
@@ -73,5 +77,4 @@ Last updated: 2026-11-13
 - [Range Hood Extractor Blowers & Kitchen Exhaust Fans](guides/range-hood-blowers-kitchen-exhaust-fans.html)
 - [SFP (Specific Fan Power): How to Calculate It and What Counts as Good](guides/sfp-specific-fan-power.html)
 - [What is the impact of blockage on the performance of an axial fan?](guides/axial-fan-blockage-installation-clearance-selection-guide.html)
-- [Why 800VDC Brushless Fans Are the New Standard](guides/why-800vdc-brushless-fans-are-the-new-standard-for-megawatt-high-voltage-thermal-management.html)
 - [Why Hydroponics Prefer EC Backward-Curved Fans](guides/why-hydroponics-and-plant-factories-prefer-ec-backward-curved-centrifugal-fans-an-in-depth-comparison-with-ec-double-inlet-blowers.html)

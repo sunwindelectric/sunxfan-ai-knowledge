@@ -41,8 +41,12 @@ If a fan runs 24/7 — in a data center, range hood, AHU or grow room — the mo
 
 For intermittent duty, AC is still the lowest up-front cost. For anything that runs continuously, EC pays for itself — often within **1–2 years** — through energy savings alone, while adding stepless control and lower noise. SUNXFAN<sup>®</sup>'s catalog is EC/DC-first for exactly this reason; AC equivalents are available on request for price-sensitive projects.
 
+## How the quoted figures are derived
+
+Efficiency and savings statements describe the same duty point, not a blanket guarantee. The >85% figure is EC motor efficiency at the rated operating point, not the fan’s overall air power efficiency. Savings of up to 70% apply at part load, where an EC fan reduces speed while a fixed-speed AC fan is throttled by dampers; the actual gain depends on the load profile, running hours and electricity price. The heat-load rule of 170–200 m³/h per kW assumes an allowable temperature rise of 10–15 K; for other limits use Q = P / (ρ · c_p · ΔT), with ρ = 1.2 kg/m³ and c_p = 1.005 kJ/(kg·K).
+
 ---
 
 Source: [https://en.sunxfan.com/en/guides/ec-vs-ac-fans-which-saves-more-energy/](https://en.sunxfan.com/en/guides/ec-vs-ac-fans-which-saves-more-energy/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

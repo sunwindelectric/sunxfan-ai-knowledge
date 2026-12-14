@@ -348,9 +348,10 @@ the fan that is quietest at your duty point".**
 - [Axial vs Centrifugal Fans — Pressure, Airflow and Use Cases](https://en.sunxfan.com/en/blog/axial-fan-vs-centrifugal-fan-difference/)
 - [IE5 PMSM Motors: How Smart EC Fans Cut Energy Use](https://en.sunxfan.com/en/blog/inside-ie5-pmsm-ec-fan-technology/)
 - [SISW vs DIDW Centrifugal Fans](https://en.sunxfan.com/en/blog/sisw-vs-didw-centrifugal-fans/)
+- [Low-Noise Fan Selection — Drop Speed First, Then the Impeller](https://en.sunxfan.com/en/keywords/low-noise-fan/)
 
 ---
 
 Source: [https://en.sunxfan.com/en/blog/what-is-fan-noise/](https://en.sunxfan.com/en/blog/what-is-fan-noise/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

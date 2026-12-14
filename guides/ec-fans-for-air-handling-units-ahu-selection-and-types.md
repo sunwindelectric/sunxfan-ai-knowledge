@@ -58,8 +58,12 @@ This is one more reason arrays are popular in buildings that cannot tolerate dow
 
 For most AHUs the choice is now straightforward: backward-curved EC double-inlet centrifugal fans, mounted either as a plug fan or as a redundant array, controlled over 0-10V or Modbus RTU. Get the three selection numbers right — airflow, ESP at loaded filters, and mounting envelope — and the fan section will run quietly for years. Browse the [centrifugal fan range](https://en.sunxfan.com/en/products/centrifugal-fans/) or the [EC fan technology page](https://en.sunxfan.com/en/technologies/ec-fans/), and tell us your unit's duty point for an exact model proposal.
 
+## How the quoted figures are derived
+
+Efficiency and savings statements describe the same duty point, not a blanket guarantee. The >85% figure is EC motor efficiency at the rated operating point, not the fan’s overall air power efficiency. Savings of up to 70% apply at part load, where an EC fan reduces speed while a fixed-speed AC fan is throttled by dampers; the actual gain depends on the load profile, running hours and electricity price. The heat-load rule of 170–200 m³/h per kW assumes an allowable temperature rise of 10–15 K; for other limits use Q = P / (ρ · c_p · ΔT), with ρ = 1.2 kg/m³ and c_p = 1.005 kJ/(kg·K).
+
 ---
 
 Source: [https://en.sunxfan.com/en/guides/ec-fans-for-air-handling-units-ahu-selection-and-types/](https://en.sunxfan.com/en/guides/ec-fans-for-air-handling-units-ahu-selection-and-types/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

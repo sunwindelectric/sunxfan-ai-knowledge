@@ -1,6 +1,6 @@
 ---
 title: "EC Fan Products Guide: Centrifugal & Axial Series"
-description: "A guided tour of the complete SUNXFAN fan product puzzle: 120+ models across 25 series in two families — EC centrifugal fans (SF, BC, DG, CF duct units) and DC/EC axial fans (AF, AS, AG, 800VDC) — all built on one IE5 PMSM motor platform, with representative models like the SF146A-E092A3-02 and AG305A-D092BA-Y1."
+description: "A guided tour of the complete SUNXFAN fan product puzzle: 121 models across 25 series in two families — EC centrifugal fans (SF, BC, DG, CF duct units) and DC/EC axial fans (AF, AS, AG, 800VDC) — with the EC range built on one IE5 PMSM motor platform, plus representative models like the SF146A-E092A3-02 and AG305A-D092BA-Y1."
 layout: kb
 ---
 
@@ -14,7 +14,7 @@ layout: kb
     loading="lazy"
     decoding="async"
   />
-  When customers ask what SUNXFAN<sup>®</sup> actually makes, we like to describe our catalog as a <strong>puzzle</strong> — 120+ fan models across 25 series that click together into one complete thermal-management picture. Every piece is engineered and manufactured in-house in our 10,000+ m² factory, and every piece shares the same DNA: IE5-grade permanent-magnet synchronous motors with electronic commutation (EC/DC), wide-voltage power electronics, and precision speed control. The puzzle has two large corners — <strong>centrifugal fans</strong> and <strong>axial fans</strong> — and each corner holds the series your project needs. Let us walk you through it, piece by piece.
+  When customers ask what SUNXFAN<sup>®</sup> actually makes, we like to describe our catalog as a <strong>puzzle</strong> — 121 fan models across 25 series that click together into one complete thermal-management picture. Every piece is engineered and manufactured in-house in our 10,000+ m² factory, and the EC models share one DNA: IE5-grade permanent-magnet synchronous motors with electronic commutation, while the DC and AC models use their own motor platforms, wide-voltage power electronics, and precision speed control. The puzzle has two large corners — <strong>centrifugal fans</strong> and <strong>axial fans</strong> — and each corner holds the series your project needs. Let us walk you through it, piece by piece.
 </p>
 
 ### 1. The Centrifugal Fan Family: High Static Pressure, EC Precision
@@ -39,7 +39,7 @@ The standout is the **800VDC axial series**, and this is where we allow ourselve
 
 ### 3. One Technology Platform Behind Every Piece
 
-What makes the puzzle coherent rather than a random assortment is the platform underneath. Every SUNXFAN series — centrifugal or axial — is built around our own IE5 PMSM electronically commutated motors, covering wide-voltage formats from 8-60 VDC and 100-280 VAC single-phase through 277-480 VAC three-phase to 460-850 VDC. All models share the 0-10V/PWM control convention, are RoHS/REACH/WEEE compliant, and carry a 5-year warranty on core components. Since 2017, this platform approach has earned the trust of 800+ partners — and it is what lets us quote, customize, and ship with the consistency industrial buyers actually measure us on.
+What makes the puzzle coherent rather than a random assortment is the platform underneath. Every EC series — centrifugal or axial — is built around our own IE5 PMSM electronically commutated motors, covering wide-voltage formats from 8-60 VDC and 100-280 VAC single-phase through 277-480 VAC three-phase to 460-850 VDC. The DC and AC models in the range use their own motor platforms. All models share the 0-10V/PWM control convention, are RoHS/REACH/WEEE compliant, and carry a 5-year warranty on core components. Since 2017, this platform approach has earned the trust of 800+ partners — and it is what lets us quote, customize, and ship with the consistency industrial buyers actually measure us on.
 
 ### 4. Putting the Puzzle Together for Your Project
 
@@ -49,8 +49,12 @@ Browse the full catalog on our [products page](https://en.sunxfan.com/en/product
 
 <p style="clear:both;"></p>
 
+## Note on the platform statement and the catalogue counts
+
+The single IE5 PMSM platform statement applies to the EC range: 93 EC models across 24 series. The remaining 21 DC and 7 AC models use their own motor platforms. Catalogue totals are 121 production models across 25 series — 97 centrifugal, 15 axial and 9 fan units — so 24 of the 25 series contain EC models, while the 800 VDC axial series is DC only.
+
 ---
 
 Source: [https://en.sunxfan.com/en/guides/sunxfan-fan-product-puzzle-centrifugal-and-axial-series-explained/](https://en.sunxfan.com/en/guides/sunxfan-fan-product-puzzle-centrifugal-and-axial-series-explained/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

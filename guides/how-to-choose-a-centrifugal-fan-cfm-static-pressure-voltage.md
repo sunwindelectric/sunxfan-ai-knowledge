@@ -54,8 +54,12 @@ Match control to the application (0-10V/PWM, 0-5V, 0-6.5V, Modbus RTU, 3/4-speed
 
 Work the four steps in order: airflow → static pressure → voltage → control. If you are unsure of your system's pressure drop, send us the duct layout, filter type and heat load, and we will size the fan and confirm the model, voltage and speed-control configuration.
 
+## How the quoted figures are derived
+
+Efficiency and savings statements describe the same duty point, not a blanket guarantee. The >85% figure is EC motor efficiency at the rated operating point, not the fan’s overall air power efficiency. Savings of up to 70% apply at part load, where an EC fan reduces speed while a fixed-speed AC fan is throttled by dampers; the actual gain depends on the load profile, running hours and electricity price. The heat-load rule of 170–200 m³/h per kW assumes an allowable temperature rise of 10–15 K; for other limits use Q = P / (ρ · c_p · ΔT), with ρ = 1.2 kg/m³ and c_p = 1.005 kJ/(kg·K).
+
 ---
 
 Source: [https://en.sunxfan.com/en/guides/how-to-choose-a-centrifugal-fan-cfm-static-pressure-voltage/](https://en.sunxfan.com/en/guides/how-to-choose-a-centrifugal-fan-cfm-static-pressure-voltage/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

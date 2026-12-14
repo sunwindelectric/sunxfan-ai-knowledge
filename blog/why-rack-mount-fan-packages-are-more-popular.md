@@ -110,10 +110,12 @@ Browse the complete family on the
 filter the [fan units category](https://en.sunxfan.com/en/products/?category=fan-units) for
 compatibility options. For background on the centrifugal technology inside
 these packages, see our
-[SISW vs DIDW comparison](https://en.sunxfan.com/en/blog/sisw-vs-didw-centrifugal-fans/).
+[SISW vs DIDW comparison](https://en.sunxfan.com/en/blog/sisw-vs-didw-centrifugal-fans/). For the
+sizing side of the same question — heat load first, then duct resistance — see
+[rack-mount fan selection](https://en.sunxfan.com/en/keywords/rack-mount-fan/).
 
 ---
 
 Source: [https://en.sunxfan.com/en/blog/why-rack-mount-fan-packages-are-more-popular/](https://en.sunxfan.com/en/blog/why-rack-mount-fan-packages-are-more-popular/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

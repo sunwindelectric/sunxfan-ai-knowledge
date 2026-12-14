@@ -1,6 +1,6 @@
 ---
 title: "Mechanical Ventilation Types Explained: MVHR, ERV and PIV"
-description: "A plain-language tour of the main mechanical ventilation types — exhaust-only, supply-only, balanced, MVHR, ERV and, for existing UK housing, PIV — and the role fan components play in each."
+description: "A plain-language tour of every main mechanical ventilation type — exhaust-only, supply-only, balanced, MVHR, ERV and PIV — and the fan parts behind each one."
 layout: kb
 ---
 
@@ -58,4 +58,4 @@ Exhaust-only, supply-only, balanced, MVHR, ERV, PIV — six names, one decision 
 
 Source: [https://en.sunxfan.com/en/guides/mechanical-ventilation-types-mvhr-erv-piv-explained/](https://en.sunxfan.com/en/guides/mechanical-ventilation-types-mvhr-erv-piv-explained/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

@@ -91,10 +91,12 @@ platform give engineers the data they need to justify the switch — and the
 headroom to scale it across a fleet.
 
 Contact the SUNXFAN<sup>®</sup> engineering team to run a fan-matching analysis against your
-operating point, or request a sample for validation.
+operating point, or request a sample for validation. If you already know the duty
+point, start from
+[EC centrifugal fans selected by airflow and static pressure](https://en.sunxfan.com/en/keywords/ec-centrifugal-fan/).
 
 ---
 
 Source: [https://en.sunxfan.com/en/blog/inside-ie5-pmsm-ec-fan-technology/](https://en.sunxfan.com/en/blog/inside-ie5-pmsm-ec-fan-technology/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

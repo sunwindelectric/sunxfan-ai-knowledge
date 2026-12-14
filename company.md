@@ -20,4 +20,4 @@ layout: kb
 
 Source: [https://en.sunxfan.com/en/about/](https://en.sunxfan.com/en/about/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

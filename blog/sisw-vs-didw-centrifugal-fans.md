@@ -124,8 +124,12 @@ across AC, DC and EC motor types. For the fundamentals behind inlet
 configurations, start with our
 [axial vs centrifugal comparison](https://en.sunxfan.com/en/blog/axial-fan-vs-centrifugal-fan-difference/).
 
+For a side-by-side table of the models we build in each arrangement — airflow,
+static pressure and housing envelope on one row per model — see
+[SISW vs DIDW centrifugal fan selection](https://en.sunxfan.com/en/keywords/sisw-didw-centrifugal-fans/).
+
 ---
 
 Source: [https://en.sunxfan.com/en/blog/sisw-vs-didw-centrifugal-fans/](https://en.sunxfan.com/en/blog/sisw-vs-didw-centrifugal-fans/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

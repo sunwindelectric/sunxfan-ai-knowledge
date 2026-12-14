@@ -139,7 +139,7 @@ Plot any blocked measurement on these same axes and the blockage shows up as the
 
 ## Sizing the AS Series for a Real Installation
 
-![SUNXFAN<sup>®</sup> AS series EC axial fan with integrated wall ring and guard](https://en.sunxfan.com/images/series/as-axial-fan-guard-ring-axial-fan-series-photo.webp)
+![SUNXFAN® AS series EC axial fan with integrated wall ring and guard](https://en.sunxfan.com/images/series/as-axial-fan-guard-ring-axial-fan-series-photo.webp)
 
 *The AS series — high-airflow EC axial fans with a wall ring and guard integrated in the ring, 380-480 V AC three-phase, IP55, −40 °C to +65 °C.*
 
@@ -218,8 +218,12 @@ For the AS series, four numbers settle most arguments: **half an impeller diamet
 
 For a unit-by-unit comparison across the family, see the [AS Axial-Fan Integrated Guard Ring series](https://en.sunxfan.com/en/products/series/as-axial-fan-guard-ring/) or the [AS910A-E150A3-01 product page](https://en.sunxfan.com/en/products/as910a-e150a3-01/). If your duty is dominated by static pressure rather than by bulk airflow, compare against the [centrifugal fan selection guide](https://en.sunxfan.com/en/guides/how-to-choose-a-centrifugal-fan-cfm-static-pressure-voltage/) before committing to an axial fan.
 
+## How the quoted figures are derived
+
+Efficiency and savings statements describe the same duty point, not a blanket guarantee. The >85% figure is EC motor efficiency at the rated operating point, not the fan’s overall air power efficiency. Savings of up to 70% apply at part load, where an EC fan reduces speed while a fixed-speed AC fan is throttled by dampers; the actual gain depends on the load profile, running hours and electricity price. The heat-load rule of 170–200 m³/h per kW assumes an allowable temperature rise of 10–15 K; for other limits use Q = P / (ρ · c_p · ΔT), with ρ = 1.2 kg/m³ and c_p = 1.005 kJ/(kg·K).
+
 ---
 
 Source: [https://en.sunxfan.com/en/guides/axial-fan-blockage-installation-clearance-selection-guide/](https://en.sunxfan.com/en/guides/axial-fan-blockage-installation-clearance-selection-guide/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

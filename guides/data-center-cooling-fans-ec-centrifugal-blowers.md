@@ -48,8 +48,12 @@ In a rear door heat exchanger, a water coil is mounted to the back door of the r
 
 For standard server racks on 230V AC, the **BC280A-E092D3-01** (1540 m³/h, 715 Pa) offers the best balance of static pressure and efficiency. For high-density rows, step up to the **BC310A-E092E3-02** (2500 m³/h, 715 Pa). If your facility runs a central DC bus, the **DG200D-D092B0-01** (310 V DC) removes the onboard rectifier and shifts conversion heat out of the rack. Tell us your total heat load and power architecture, and we will confirm the exact fan and speed-control configuration.
 
+## How the quoted figures are derived
+
+Efficiency and savings statements describe the same duty point, not a blanket guarantee. The >85% figure is EC motor efficiency at the rated operating point, not the fan’s overall air power efficiency. Savings of up to 70% apply at part load, where an EC fan reduces speed while a fixed-speed AC fan is throttled by dampers; the actual gain depends on the load profile, running hours and electricity price. The heat-load rule of 170–200 m³/h per kW assumes an allowable temperature rise of 10–15 K; for other limits use Q = P / (ρ · c_p · ΔT), with ρ = 1.2 kg/m³ and c_p = 1.005 kJ/(kg·K).
+
 ---
 
 Source: [https://en.sunxfan.com/en/guides/data-center-cooling-fans-ec-centrifugal-blowers/](https://en.sunxfan.com/en/guides/data-center-cooling-fans-ec-centrifugal-blowers/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_

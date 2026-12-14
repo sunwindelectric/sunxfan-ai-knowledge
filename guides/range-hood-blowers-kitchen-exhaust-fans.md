@@ -40,8 +40,12 @@ Choosing a kitchen extractor blower comes down to three things: enough airflow t
 
 For most residential range hoods, the **SF146A-E092A3-02** (230 V AC, 1080 m³/h) hits the airflow/price/noise sweet spot for European and global markets, while **SF146A-E092A1-01** (115 V AC, 860 m³/h) covers North America. For high-CFM island hoods and commercial extraction, step up to the **SF160D-E092B3-42** (1690 m³/h) or the universal-voltage **SF235A-E092B3-F2**. Tell us your hood width, ducting and regional voltage, and our engineers will confirm the exact model.
 
+## How the quoted figures are derived
+
+Efficiency and savings statements describe the same duty point, not a blanket guarantee. The >85% figure is EC motor efficiency at the rated operating point, not the fan’s overall air power efficiency. Savings of up to 70% apply at part load, where an EC fan reduces speed while a fixed-speed AC fan is throttled by dampers; the actual gain depends on the load profile, running hours and electricity price. The heat-load rule of 170–200 m³/h per kW assumes an allowable temperature rise of 10–15 K; for other limits use Q = P / (ρ · c_p · ΔT), with ρ = 1.2 kg/m³ and c_p = 1.005 kJ/(kg·K).
+
 ---
 
 Source: [https://en.sunxfan.com/en/guides/range-hood-blowers-kitchen-exhaust-fans/](https://en.sunxfan.com/en/guides/range-hood-blowers-kitchen-exhaust-fans/)
 
-_Last updated: 2026-11-13_
+_Last updated: 2026-12-14_
