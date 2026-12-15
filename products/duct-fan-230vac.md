@@ -50,7 +50,7 @@ SUNXFAN DUCT-FAN-230VAC series: 7 models. All figures below are manufacturer dat
 
 ### Applications
 
-EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1,750 m³/h at up to 1,010 Pa. Backward-curved EC wheels develop real static pressure where cheap axial duct fans stall. 120/230 V versions, 0-10V/PWM, IP54, 58–66 dB(A).
+EC duct fan for bathroom, kitchen and MVHR duct runs: 320 m³/h at 905 Pa, 230 VAC, 85 W, 58 dB(A), IP54.
 
 ### FAQ
 
@@ -82,7 +82,7 @@ A: Yes, our company's EC Duct Fan installation dimensions are compatible with th
 
 ### Applications
 
-EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1,750 m³/h at up to 1,010 Pa. Backward-curved EC wheels develop real static pressure where cheap axial duct fans stall. 120/230 V versions, 0-10V/PWM, IP54, 58–66 dB(A).
+EC duct fan for bathroom, kitchen and MVHR duct runs: 380 m³/h at 810 Pa, 120 VAC, 85 W, 60dB(A), IP54.
 
 ## CF150A-E072B3-01 — 6 Inch EC Duct Fan CF150A-E072B3-01 — 720 m³/h
 
@@ -107,7 +107,7 @@ EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1
 
 ### Applications
 
-EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1,750 m³/h at up to 1,010 Pa. Backward-curved EC wheels develop real static pressure where cheap axial duct fans stall. 120/230 V versions, 0-10V/PWM, IP54, 58–66 dB(A).
+EC duct fan for bathroom, kitchen and MVHR duct runs: 720 m³/h at 905 Pa, 230 VAC, 115 W, 60 dB(A), IP54.
 
 ### FAQ
 
@@ -148,7 +148,7 @@ So an EC duct fan is not just a fan with a different blade — the motor and con
 
 ### Applications
 
-EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1,750 m³/h at up to 1,010 Pa. Backward-curved EC wheels develop real static pressure where cheap axial duct fans stall. 120/230 V versions, 0-10V/PWM, IP54, 58–66 dB(A).
+EC duct fan for bathroom, kitchen and MVHR duct runs: 820 m³/h at 710 Pa, 120 VAC, 115 W, 61dB(A), IP54.
 
 ### FAQ
 
@@ -180,7 +180,7 @@ A: That is exactly what the pressure budget is for. A typical carbon filter cost
 
 ### Applications
 
-EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1,750 m³/h at up to 1,010 Pa. Backward-curved EC wheels develop real static pressure where cheap axial duct fans stall. 120/230 V versions, 0-10V/PWM, IP54, 58–66 dB(A).
+EC duct fan for bathroom, kitchen and MVHR duct runs: 1080 m³/h at 905 Pa, 230 VAC, 160 W, 63 dB(A), IP54.
 
 ### FAQ
 
@@ -216,7 +216,7 @@ A: HVAC supply and exhaust systems, bathroom, toilet, and kitchen ventilation, c
 
 ### Applications
 
-EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1,750 m³/h at up to 1,010 Pa. Backward-curved EC wheels develop real static pressure where cheap axial duct fans stall. 120/230 V versions, 0-10V/PWM, IP54, 58–66 dB(A).
+EC duct fan for bathroom, kitchen and MVHR duct runs: 1205 m³/h at 1010 Pa, 120 VAC, 160 W, 64dB(A), IP54.
 
 ## CF315A-E092E3-01 — 12 Inch EC Duct Fan CF315A-E092E3-01 — 1750 m³/h
 
@@ -241,7 +241,7 @@ EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1
 
 ### Applications
 
-EC inline duct fans (100–315 mm spigot) that clamp into round ducting: 320–1,750 m³/h at up to 1,010 Pa. Backward-curved EC wheels develop real static pressure where cheap axial duct fans stall. 120/230 V versions, 0-10V/PWM, IP54, 58–66 dB(A).
+EC duct fan for bathroom, kitchen and MVHR duct runs: 1750 m³/h at 1001 Pa, 230 VAC, 220 W, 66 dB(A), IP54.
 
 ### FAQ
 
@@ -275,4 +275,4 @@ No carbon brushes, no belts, no mechanical commutation—long bearing life and e
 
 Source: [https://en.sunxfan.com/en/products/series/duct-fan-230vac/](https://en.sunxfan.com/en/products/series/duct-fan-230vac/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

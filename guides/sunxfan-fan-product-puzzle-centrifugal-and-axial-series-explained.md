@@ -57,4 +57,4 @@ The single IE5 PMSM platform statement applies to the EC range: 93 EC models acr
 
 Source: [https://en.sunxfan.com/en/guides/sunxfan-fan-product-puzzle-centrifugal-and-axial-series-explained/](https://en.sunxfan.com/en/guides/sunxfan-fan-product-puzzle-centrifugal-and-axial-series-explained/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

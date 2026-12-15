@@ -48,7 +48,7 @@ SUNXFAN AS Axial Fan- Guard-Ring series: 4 models. All figures below are manufac
 
 ### Applications
 
-Large EC axial fans (760–960 mm impeller, 380–480 V AC) with wall ring and guard for free-cooling walls, large AHUs and industrial air exchange. 16,500–29,000 m³/h per fan; 0-10V/PWM and Modbus RTU for plant integration. -40 °C to +65 °C operating window.
+EC axial fan for cooling towers, condensers and industrial exhaust: 16500 m³/h at 300 Pa, 380-480 V AC, 1100 W, 69 dB(A), IP55.
 
 ## AS860A-E150A3-01 — EC860 Axial Fan — 24000 m³/h
 
@@ -74,7 +74,7 @@ Large EC axial fans (760–960 mm impeller, 380–480 V AC) with wall ring and g
 
 ### Applications
 
-Large EC axial fans (760–960 mm impeller, 380–480 V AC) with wall ring and guard for free-cooling walls, large AHUs and industrial air exchange. 16,500–29,000 m³/h per fan; 0-10V/PWM and Modbus RTU for plant integration. -40 °C to +65 °C operating window.
+EC axial fan for cooling towers, condensers and industrial exhaust: 24000 m³/h at 300 Pa, 380-480 V AC, 1800 W, 72 dB(A), IP55.
 
 ## AS910A-E150A3-01 — EC910 Axial Fan — 25000 m³/h
 
@@ -100,7 +100,7 @@ Large EC axial fans (760–960 mm impeller, 380–480 V AC) with wall ring and g
 
 ### Applications
 
-Large EC axial fans (760–960 mm impeller, 380–480 V AC) with wall ring and guard for free-cooling walls, large AHUs and industrial air exchange. 16,500–29,000 m³/h per fan; 0-10V/PWM and Modbus RTU for plant integration. -40 °C to +65 °C operating window.
+EC axial fan for cooling towers, condensers and industrial exhaust: 25000 m³/h at 300 Pa, 380-480 V AC, 1800 W, 73 dB(A), IP55.
 
 ### FAQ
 
@@ -164,10 +164,10 @@ A: The EC electronics expose the fan as a Modbus RTU slave: the BMS writes the s
 
 ### Applications
 
-Large EC axial fans (760–960 mm impeller, 380–480 V AC) with wall ring and guard for free-cooling walls, large AHUs and industrial air exchange. 16,500–29,000 m³/h per fan; 0-10V/PWM and Modbus RTU for plant integration. -40 °C to +65 °C operating window.
+EC axial fan for cooling towers, condensers and industrial exhaust: 29000 m³/h at 300 Pa, 380-480 V AC, 3200 W, 75 dB(A), IP55.
 
 ---
 
 Source: [https://en.sunxfan.com/en/products/series/as-axial-fan-guard-ring/](https://en.sunxfan.com/en/products/series/as-axial-fan-guard-ring/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

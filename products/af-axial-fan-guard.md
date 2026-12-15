@@ -48,7 +48,7 @@ SUNXFAN AF Axial Fan- Guard series: 5 models. All figures below are manufacturer
 
 ### Applications
 
-Guarded axial fans for free-air blowing and low-pressure ducted duty — condensers, dry coolers, evaporators and outdoor machine compartments. Below ~300 Pa axial geometry moves the most air per watt; this series covers 1,750–10,000 m³/h at up to 300 Pa. AC (230 V / 380 V 3-ph) and EC builds, IP54, powder-coated wire guard fitted.
+EC axial fan for workshops, paint booths and warehouse ventilation: 2200 m³/h at 180 Pa, 230 V AC, 165 W, 66 dB(A), IP54.
 
 ### FAQ
 
@@ -88,7 +88,7 @@ A: Size by coil face velocity first — 2.5–3.5 m/s is the usual condenser win
 
 ### Applications
 
-Guarded axial fans for free-air blowing and low-pressure ducted duty — condensers, dry coolers, evaporators and outdoor machine compartments. Below ~300 Pa axial geometry moves the most air per watt; this series covers 1,750–10,000 m³/h at up to 300 Pa. AC (230 V / 380 V 3-ph) and EC builds, IP54, powder-coated wire guard fitted.
+AC axial fan for workshops, paint booths and warehouse ventilation: 1750 m³/h at 180 Pa, 3-380 V AC, 75 W, 55 dB(A), IP54.
 
 ## AF400D-A106A3-01 — AC400 Axial Fan — 3600 m³/h
 
@@ -113,7 +113,7 @@ Guarded axial fans for free-air blowing and low-pressure ducted duty — condens
 
 ### Applications
 
-Guarded axial fans for free-air blowing and low-pressure ducted duty — condensers, dry coolers, evaporators and outdoor machine compartments. Below ~300 Pa axial geometry moves the most air per watt; this series covers 1,750–10,000 m³/h at up to 300 Pa. AC (230 V / 380 V 3-ph) and EC builds, IP54, powder-coated wire guard fitted.
+AC axial fan for workshops, paint booths and warehouse ventilation: 3600 m³/h at 180 Pa, 3-380 V AC, 180 W, 66 dB(A), IP54.
 
 ## AF500D-A106C3-01 — AC500 Axial Fan — 7050 m³/h
 
@@ -138,7 +138,7 @@ Guarded axial fans for free-air blowing and low-pressure ducted duty — condens
 
 ### Applications
 
-Guarded axial fans for free-air blowing and low-pressure ducted duty — condensers, dry coolers, evaporators and outdoor machine compartments. Below ~300 Pa axial geometry moves the most air per watt; this series covers 1,750–10,000 m³/h at up to 300 Pa. AC (230 V / 380 V 3-ph) and EC builds, IP54, powder-coated wire guard fitted.
+AC axial fan for workshops, paint booths and warehouse ventilation: 7050 m³/h at 180 Pa, 3-380 V AC, 410 W, 73 dB(A), IP54.
 
 ## AF600D-A137A3-01 — AC600 Axial Fan — 10000 m³/h
 
@@ -163,10 +163,10 @@ Guarded axial fans for free-air blowing and low-pressure ducted duty — condens
 
 ### Applications
 
-Guarded axial fans for free-air blowing and low-pressure ducted duty — condensers, dry coolers, evaporators and outdoor machine compartments. Below ~300 Pa axial geometry moves the most air per watt; this series covers 1,750–10,000 m³/h at up to 300 Pa. AC (230 V / 380 V 3-ph) and EC builds, IP54, powder-coated wire guard fitted.
+AC axial fan for workshops, paint booths and warehouse ventilation: 10000 m³/h at 300 Pa, 3-380 V AC, 700 W, 80 dB(A), IP54.
 
 ---
 
 Source: [https://en.sunxfan.com/en/products/series/af-axial-fan-guard/](https://en.sunxfan.com/en/products/series/af-axial-fan-guard/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

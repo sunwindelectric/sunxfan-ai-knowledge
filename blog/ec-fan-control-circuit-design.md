@@ -180,4 +180,4 @@ There is no absolute ranking of "more advanced". The real dividing line is **whe
 
 Source: [https://en.sunxfan.com/en/blog/ec-fan-control-circuit-design/](https://en.sunxfan.com/en/blog/ec-fan-control-circuit-design/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

@@ -118,4 +118,4 @@ sizing side of the same question — heat load first, then duct resistance — s
 
 Source: [https://en.sunxfan.com/en/blog/why-rack-mount-fan-packages-are-more-popular/](https://en.sunxfan.com/en/blog/why-rack-mount-fan-packages-are-more-popular/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

@@ -66,4 +66,4 @@ Efficiency and savings statements describe the same duty point, not a blanket gu
 
 Source: [https://en.sunxfan.com/en/guides/ec-fans-for-air-handling-units-ahu-selection-and-types/](https://en.sunxfan.com/en/guides/ec-fans-for-air-handling-units-ahu-selection-and-types/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

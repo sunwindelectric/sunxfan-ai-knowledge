@@ -47,7 +47,7 @@ SUNXFAN AG Axial Fan- Flange series: 3 models. All figures below are manufacture
 
 ### Applications
 
-Flanged axial fans (280×280 frame) that bolt directly onto ducts, spigots and cabinet cut-outs — sealed connection, no recirculation losses. 1,100–1,950 m³/h at 300–500 Pa for cabinet ventilation and heat-exchanger duty. DC (24 V / 310 V) and EC (230 V AC) versions with 0-10V/PWM.
+DC axial fan for condensers, cooling towers and AHU walls: 1100 m³/h at 500 Pa, 24 V DC, 120 W, 67 dB(A), IP54.
 
 ## AG250B-D092A0-01 — DC28080 Axial Fan — 1950 m³/h
 
@@ -72,7 +72,7 @@ Flanged axial fans (280×280 frame) that bolt directly onto ducts, spigots and c
 
 ### Applications
 
-Flanged axial fans (280×280 frame) that bolt directly onto ducts, spigots and cabinet cut-outs — sealed connection, no recirculation losses. 1,100–1,950 m³/h at 300–500 Pa for cabinet ventilation and heat-exchanger duty. DC (24 V / 310 V) and EC (230 V AC) versions with 0-10V/PWM.
+DC axial fan for condensers, cooling towers and AHU walls: 1950 m³/h at 300 Pa, 310 V DC, 140 W, 69 dB(A), IP54.
 
 ## AG250C-E072B3-03 — EC28080 Axial Fan — 1850 m³/h
 
@@ -97,7 +97,7 @@ Flanged axial fans (280×280 frame) that bolt directly onto ducts, spigots and c
 
 ### Applications
 
-Flanged axial fans (280×280 frame) that bolt directly onto ducts, spigots and cabinet cut-outs — sealed connection, no recirculation losses. 1,100–1,950 m³/h at 300–500 Pa for cabinet ventilation and heat-exchanger duty. DC (24 V / 310 V) and EC (230 V AC) versions with 0-10V/PWM.
+EC axial fan for condensers, cooling towers and AHU walls: 1850 m³/h at 300 Pa, 230 V AC, 120 W, 68 dB(A), IP44.
 
 ### FAQ
 
@@ -127,4 +127,4 @@ A: This one is rated to 300 Pa — a typical ceiling for a well-made axial of th
 
 Source: [https://en.sunxfan.com/en/products/series/ag-axial-fan-flange/](https://en.sunxfan.com/en/products/series/ag-axial-fan-flange/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

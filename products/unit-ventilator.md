@@ -45,7 +45,7 @@ SUNXFAN UNIT-VENTILATOR series: 2 models. All figures below are manufacturer dat
 
 ### Applications
 
-EC blowers on a 110–254 V universal mains input — one SKU for every region. 1,100–3,450 m³/h at ~700 Pa for heat-recovery ventilators, ERV/HRV cores and greenhouse air distribution. Soft-start EC motor, 0-10V/PWM or 4-speed, IP54, 56–66 dB(A).
+EC rack-mount blower for server racks and telecom cabinets: 1100 m³/h at 680 Pa, 110-254 VAC, 180 W, 56dB(A), IP54.
 
 ### FAQ
 
@@ -55,9 +55,9 @@ A: EC Fan Units reduce energy consumption and costs, enable precise climate regu
 
 **Q: Why can selecting EC centrifugal fans significantly reduce operating costs?**
 
-A: EC fans are more energy-efficient than traditional AC fans in HVAC ventilation systems. In the HVAC industry, ventilation system energy consumption can account for 70% of total operating costs, making energy efficiency the primary economic consideration. EC fans (Electronically Commutated) utilize permanent magnet synchronous motors (PMSM) and built-in digital controllers, fundamentally eliminating brush wear, commutator losses, and slip resistance associated with traditional AC motors. This structural difference delivers significant efficiency advantages:
-1. Higher rated efficiency: EC fans can achieve efficiency above 90%, while traditional AC fans typically range between 55–70%.
-2. Substantial advantage at partial load: Greenhouse ventilation demand varies with day-night cycles and seasons, and fans operate under partial load for most of the time. Traditional AC motors experience a sharp efficiency drop to 40–55% when operating below design speed, whereas EC motors maintain high efficiency across the full speed range. In actual projects, some farms have reduced monthly electricity costs by 35% by switching to EC fan systems.
+A: EC fans are more energy-efficient than traditional AC fans in HVAC ventilation systems. In the HVAC industry, ventilation system energy consumption accounts for a large share of total operating costs, making energy efficiency the primary economic consideration. EC fans (Electronically Commutated) utilize permanent magnet synchronous motors (PMSM) and built-in digital controllers, fundamentally eliminating brush wear, commutator losses, and slip resistance associated with traditional AC motors. This structural difference delivers significant efficiency advantages:
+1. Higher rated efficiency: EC motor rated efficiency is above that of traditional AC motors.
+2. Substantial advantage at partial load: Greenhouse ventilation demand varies with day-night cycles and seasons, and fans operate under partial load for most of the time. Traditional AC motors experience a sharp efficiency drop when operating below design speed, whereas EC motors maintain high efficiency across the full speed range. In actual projects, some farms have reduced monthly electricity costs noticeably by switching to EC fan systems.
 
 **Q: How do I size classroom ventilation with this fan?**
 
@@ -87,7 +87,7 @@ A: Start from the per-person rate: current standards ask roughly 8 l/s of fresh 
 
 ### Applications
 
-EC blowers on a 110–254 V universal mains input — one SKU for every region. 1,100–3,450 m³/h at ~700 Pa for heat-recovery ventilators, ERV/HRV cores and greenhouse air distribution. Soft-start EC motor, 0-10V/PWM or 4-speed, IP54, 56–66 dB(A).
+EC rack-mount blower for server racks and telecom cabinets: 3400 m³/h at 720 Pa, 110-254 VAC, 360 W, 66dB(A), IP54.
 
 ### FAQ
 
@@ -109,4 +109,4 @@ A: A high-performance EC Inline or EC Centrifugal Fan Unit should be used as the
 
 Source: [https://en.sunxfan.com/en/products/series/unit-ventilator/](https://en.sunxfan.com/en/products/series/unit-ventilator/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_

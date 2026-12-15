@@ -46,7 +46,7 @@ SUNXFAN 800VDC Axial Fan series: 3 models. All figures below are manufacturer da
 
 ### Applications
 
-High-voltage DC axial fans that connect straight to the DC bus of solar, storage and battery-test systems — 420–800 V wide input, IP68. 1,950–9,000 m³/h at up to 1,550 Pa for battery-room ventilation and power-electronics cooling, with no inverter stage. 0-10V/PWM control; CAN 2.0/CAN FD telemetry available.
+DC axial fan for energy storage racks, EV chargers and battery cooling: 1950 m³/h at 1550 Pa, 460-800 V DC, 800 W, 83dB(A), IP68.
 
 ### FAQ
 
@@ -116,7 +116,7 @@ A: It turns the fan from an anonymous load into a reporting device. Over CAN FD 
 
 ### Applications
 
-High-voltage DC axial fans that connect straight to the DC bus of solar, storage and battery-test systems — 420–800 V wide input, IP68. 1,950–9,000 m³/h at up to 1,550 Pa for battery-room ventilation and power-electronics cooling, with no inverter stage. 0-10V/PWM control; CAN 2.0/CAN FD telemetry available.
+DC axial fan for energy storage racks, EV chargers and battery cooling: 4000 m³/h at 750 Pa, 480-650 V DC, 1200 W, IP68.
 
 ## AG400A-D092BA-02 — DC400 Axial Fan — 9000 m³/h
 
@@ -141,10 +141,10 @@ High-voltage DC axial fans that connect straight to the DC bus of solar, storage
 
 ### Applications
 
-High-voltage DC axial fans that connect straight to the DC bus of solar, storage and battery-test systems — 420–800 V wide input, IP68. 1,950–9,000 m³/h at up to 1,550 Pa for battery-room ventilation and power-electronics cooling, with no inverter stage. 0-10V/PWM control; CAN 2.0/CAN FD telemetry available.
+DC axial fan for energy storage racks, EV chargers and battery cooling: 9000 m³/h at 850 Pa, 420-750 V DC, 1500 W, 75 dB(A), IP68.
 
 ---
 
 Source: [https://en.sunxfan.com/en/products/series/800vdc-axial-fan/](https://en.sunxfan.com/en/products/series/800vdc-axial-fan/)
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_
