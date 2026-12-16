@@ -48,4 +48,4 @@ Efficiency and savings statements describe the same duty point, not a blanket gu
 
 Source: [https://en.sunxfan.com/en/guides/range-hood-blowers-kitchen-exhaust-fans/](https://en.sunxfan.com/en/guides/range-hood-blowers-kitchen-exhaust-fans/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

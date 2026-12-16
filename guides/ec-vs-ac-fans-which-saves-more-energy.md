@@ -49,4 +49,4 @@ Efficiency and savings statements describe the same duty point, not a blanket gu
 
 Source: [https://en.sunxfan.com/en/guides/ec-vs-ac-fans-which-saves-more-energy/](https://en.sunxfan.com/en/guides/ec-vs-ac-fans-which-saves-more-energy/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

@@ -56,4 +56,4 @@ This comparison is compiled and published by SUNXFAN, which is one of the suppli
 
 Source: [https://en.sunxfan.com/en/blog/top-centrifugal-fan-manufacturers-and-suppliers-worldwide/](https://en.sunxfan.com/en/blog/top-centrifugal-fan-manufacturers-and-suppliers-worldwide/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

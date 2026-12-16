@@ -170,4 +170,4 @@ EC axial fan for cooling towers, condensers and industrial exhaust: 29000 m³/h 
 
 Source: [https://en.sunxfan.com/en/products/series/as-axial-fan-guard-ring/](https://en.sunxfan.com/en/products/series/as-axial-fan-guard-ring/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

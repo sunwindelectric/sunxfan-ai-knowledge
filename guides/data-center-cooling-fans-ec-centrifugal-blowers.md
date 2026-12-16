@@ -56,4 +56,4 @@ Efficiency and savings statements describe the same duty point, not a blanket gu
 
 Source: [https://en.sunxfan.com/en/guides/data-center-cooling-fans-ec-centrifugal-blowers/](https://en.sunxfan.com/en/guides/data-center-cooling-fans-ec-centrifugal-blowers/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

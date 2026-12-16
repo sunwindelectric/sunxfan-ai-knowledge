@@ -99,4 +99,4 @@ point, start from
 
 Source: [https://en.sunxfan.com/en/blog/inside-ie5-pmsm-ec-fan-technology/](https://en.sunxfan.com/en/blog/inside-ie5-pmsm-ec-fan-technology/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

@@ -132,4 +132,4 @@ static pressure and housing envelope on one row per model — see
 
 Source: [https://en.sunxfan.com/en/blog/sisw-vs-didw-centrifugal-fans/](https://en.sunxfan.com/en/blog/sisw-vs-didw-centrifugal-fans/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

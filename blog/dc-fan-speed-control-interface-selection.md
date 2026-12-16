@@ -217,4 +217,4 @@ If you need a specific model's control range, PWM frequency window or lost-signa
 
 Source: [https://en.sunxfan.com/en/blog/dc-fan-speed-control-interface-selection/](https://en.sunxfan.com/en/blog/dc-fan-speed-control-interface-selection/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

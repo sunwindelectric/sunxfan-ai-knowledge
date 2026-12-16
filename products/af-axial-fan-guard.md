@@ -169,4 +169,4 @@ AC axial fan for workshops, paint booths and warehouse ventilation: 10000 m³/h 
 
 Source: [https://en.sunxfan.com/en/products/series/af-axial-fan-guard/](https://en.sunxfan.com/en/products/series/af-axial-fan-guard/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

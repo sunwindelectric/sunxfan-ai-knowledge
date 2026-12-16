@@ -226,4 +226,4 @@ Efficiency and savings statements describe the same duty point, not a blanket gu
 
 Source: [https://en.sunxfan.com/en/guides/axial-fan-blockage-installation-clearance-selection-guide/](https://en.sunxfan.com/en/guides/axial-fan-blockage-installation-clearance-selection-guide/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

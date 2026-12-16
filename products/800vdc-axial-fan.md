@@ -147,4 +147,4 @@ DC axial fan for energy storage racks, EV chargers and battery cooling: 9000 m³
 
 Source: [https://en.sunxfan.com/en/products/series/800vdc-axial-fan/](https://en.sunxfan.com/en/products/series/800vdc-axial-fan/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

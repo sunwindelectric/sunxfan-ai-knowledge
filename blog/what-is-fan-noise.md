@@ -354,4 +354,4 @@ the fan that is quietest at your duty point".**
 
 Source: [https://en.sunxfan.com/en/blog/what-is-fan-noise/](https://en.sunxfan.com/en/blog/what-is-fan-noise/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

@@ -158,4 +158,4 @@ Choose it on the four numbers that actually constrain the system — the input w
 
 Source: [https://en.sunxfan.com/en/guides/why-800vdc-brushless-fans-are-the-new-standard-for-megawatt-high-voltage-thermal-management/](https://en.sunxfan.com/en/guides/why-800vdc-brushless-fans-are-the-new-standard-for-megawatt-high-voltage-thermal-management/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_

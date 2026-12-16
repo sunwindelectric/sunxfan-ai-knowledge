@@ -46,4 +46,4 @@ If you only know the shorthand — "I need an EC225 at about 1,400 m³/h" — th
 
 Source: [https://en.sunxfan.com/en/guides/sunxfan-fan-model-code-explained/](https://en.sunxfan.com/en/guides/sunxfan-fan-model-code-explained/)
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_
